@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="43f6666f-4379-4ca6-9bad-f370e73d6c19" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;AxelXrest&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:AxelXrest/nalrd.git&quot;,
+    &quot;accountId&quot;: &quot;df462d54-9ed1-44b0-8178-c4dd2fceacc1&quot;
+  }
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2tLEOcxMoZeogXlmem5rqDeeH3v" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;com.codeium.enabled&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/xampp/htdocs/nalrd&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\xampp\htdocs\nalrd\required\css" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="nalrd" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="nalrd" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.23774.435" />
+        <option value="bundled-js-predefined-d6986cc7102b-f27c65a3e318-JavaScript-IU-251.23774.435" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="43f6666f-4379-4ca6-9bad-f370e73d6c19" name="Changes" comment="" />
+      <created>1740122923713</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1740122923713</updated>
+      <workItem from="1740122924845" duration="2877000" />
+      <workItem from="1740131674269" duration="882000" />
+      <workItem from="1740379478682" duration="26000" />
+      <workItem from="1740496578904" duration="969000" />
+      <workItem from="1741072465043" duration="9090000" />
+      <workItem from="1741144025401" duration="57000" />
+      <workItem from="1741144097401" duration="83000" />
+      <workItem from="1741144229301" duration="169000" />
+      <workItem from="1741156074426" duration="75000" />
+      <workItem from="1741159798639" duration="10000" />
+      <workItem from="1741164406301" duration="25000" />
+      <workItem from="1741164440479" duration="49000" />
+      <workItem from="1741164498312" duration="15000" />
+      <workItem from="1741164522289" duration="12000" />
+      <workItem from="1741164540617" duration="37000" />
+      <workItem from="1741164586830" duration="17000" />
+      <workItem from="1741164671466" duration="7122000" />
+      <workItem from="1741529484939" duration="30000" />
+      <workItem from="1742280745837" duration="764000" />
+      <workItem from="1742281535006" duration="85000" />
+      <workItem from="1742281663736" duration="7961000" />
+      <workItem from="1742365768218" duration="6526000" />
+      <workItem from="1742452026980" duration="2812000" />
+      <workItem from="1742466115375" duration="1062000" />
+      <workItem from="1742826356410" duration="1089000" />
+      <workItem from="1743045959775" duration="9000" />
+      <workItem from="1744021204730" duration="1131000" />
+      <workItem from="1744698297465" duration="11489000" />
+      <workItem from="1744786531006" duration="9108000" />
+      <workItem from="1744869274501" duration="6471000" />
+      <workItem from="1744877709122" duration="30000" />
+      <workItem from="1744877745949" duration="1933000" />
+      <workItem from="1744881896466" duration="349000" />
+      <workItem from="1744883547767" duration="3062000" />
+      <workItem from="1744959404206" duration="3486000" />
+      <workItem from="1745133857329" duration="595000" />
+      <workItem from="1745298438752" duration="50000" />
+      <workItem from="1745298500905" duration="22000" />
+      <workItem from="1745298531204" duration="18207000" />
+      <workItem from="1745391199506" duration="7000" />
+      <workItem from="1745474934355" duration="205000" />
+      <workItem from="1745475246326" duration="3364000" />
+      <workItem from="1745819231567" duration="615000" />
+      <workItem from="1745824285388" duration="21000" />
+      <workItem from="1746419061404" duration="5307000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
